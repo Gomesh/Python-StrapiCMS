@@ -23,9 +23,7 @@ import os
 import pandas as pd
 import requests
 
-# ==========================================
 # CONFIGURATION (Update these 3 values)
-# ==========================================
 BASE_DIR = "/home/gomesh/nav_importer"  # Use full absolute path
 EXCEL_FILE = os.path.join(BASE_DIR, "navdata101226.xlsx")
 LOG_FILE = os.path.join(BASE_DIR, "nav_import.log")
@@ -34,8 +32,6 @@ STRAPI_URL = (
     "http://localhost:1337/api/navdata"  # e.g., /api/nav-records
 )
 API_TOKEN = "87d8cfab56fae061752d85a6dfe2e0ba541b0acd16d69921e76180403bfddf4e9b9bc735ff877292bcd36f2f5c871a23e0d7a048029e6b29a21ed0ee87d8bf899eee996c9f66b051a65f1df2d917db46bf9786c7556013e5b8517a8e1283dfdc9f34341f3818ad8c7aee1d8b77d8a5da652bd7c135b7255cf137115e322a984f"
-
-# ==========================================
 
 logging.basicConfig(
     filename=LOG_FILE,
@@ -160,7 +156,7 @@ def import_excel_to_strapi():
 
 if __name__ == "__main__":
     import_excel_to_strapi()
-------------------------------------------------------------------------
+
 5. Schedule Daily Execution (10:00 PM – 10:30 PM) setup cron for this automation
 (a)on SSh
    timedatectl
